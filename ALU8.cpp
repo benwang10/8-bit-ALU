@@ -211,8 +211,5 @@ void runTests(int stage) {
     }
     cout << checks-failures << "/" << checks << " checks passed.\n";
 }
-int main() {
-    int stage = 6; // Change to 2, 3, 4, 5, 6 as you progress.
-    runTests(stage);
-    return failures == 0 ? 0 : 1;
-}
+
+#include "demo.inc"
